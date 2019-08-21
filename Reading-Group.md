@@ -1,4 +1,3 @@
-## NLP Reading Group
 
 **Time**: 12:00 PM - 13:00 PM Wed
 
