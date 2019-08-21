@@ -1,1 +1,1 @@
-Welcome to the NLP wiki!
+We hold NLP reading group every Wednesday.
