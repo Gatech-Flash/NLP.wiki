@@ -6,6 +6,7 @@
 ## Topic
 
 **Low Resource NLP**
+
 |Date | Moderator | Topic / Paper |
 |-----|---|---|
 |08/27| Haoming Jiang | Universal Neural Machine Translation for
