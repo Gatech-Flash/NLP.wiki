@@ -19,6 +19,17 @@
 | | | Massively Multilingual Neural Machine Translation [pdf](https://arxiv.org/pdf/1903.00089.pdf) |
 | | | Three Strategies to Improve One-to-Many Multilingual Translation [pdf](https://www.aclweb.org/anthology/D18-1326) |
 | | | Effective Cross-lingual Transfer of Neural Machine Translation Models without Shared Vocabularies [pdf](https://arxiv.org/pdf/1905.05475.pdf) |
+| | | Bi-Directional Differentiable Input Reconstruction for Low-Resource Neural Machine Translation [pdf](https://arxiv.org/abs/1811.01116) |
+| | | A Compact and Language-Sensitive Multilingual Translation Method [pdf](https://www.aclweb.org/anthology/P19-1117/) |
+| | | Addressing word-order Divergence in Multilingual Neural Machine Translation for extremely Low Resource Languages [pdf](https://arxiv.org/abs/1811.00383) |
+| | | Addressing word-order Divergence in Multilingual Neural Machine Translation for extremely Low Resource Languages [pdf](https://arxiv.org/pdf/1907.05019.pdf)|
+| | | Target Conditioned Sampling: Optimizing Data Selection for Multilingual Neural Machine Translation [pdf](https://arxiv.org/abs/1905.08212) |
+| | | Density Matching for Bilingual Word Embedding [pdf](https://arxiv.org/abs/1904.02343) |
+| | | Shared-Private Bilingual Word Embeddings for Neural Machine Translation [pdf](https://arxiv.org/abs/1906.03100) |
+| | | Transfer Learning in Multilingual Neural Machine Translation with Dynamic Vocabulary [pdf](https://arxiv.org/abs/1811.01137) |
+| | | Adapting Multilingual NMT to Extremely Low Resource Languages FBK’s Participation in the Basque-English Low-Resource MT Task, IWSLT 2018 [pdf](https://www.researchgate.net/profile/Surafel_Melaku_Lakew/publication/328542521_Adapting_Multilingual_NMT_to_Extremely_Low_Resource_Languages_FBK's_Participation_in_the_Basque-English_Low-Resource_MT_Task_IWSLT_2018/links/5bdcab504585150b2b996f72/Adapting-Multilingual-NMT-to-Extremely-Low-Resource-Languages-FBKs-Participation-in-the-Basque-English-Low-Resource-MT-Task-IWSLT-2018.pdf) |
+| | | Multi-Source Cross-Lingual Model Transfer: Learning What to Share [pdf](https://arxiv.org/abs/1810.03552) |
+
 
 
 
