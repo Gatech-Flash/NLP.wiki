@@ -18,6 +18,7 @@
 | | | Learning to Actively Learn Neural Machine Translation [pdf](https://www.aclweb.org/anthology/K18-1033/) |
 | | | Massively Multilingual Neural Machine Translation [pdf](https://arxiv.org/pdf/1903.00089.pdf) |
 | | | Three Strategies to Improve One-to-Many Multilingual Translation [pdf](https://www.aclweb.org/anthology/D18-1326) |
+| | | Effective Cross-lingual Transfer of Neural Machine Translation Models without Shared Vocabularies [pdf](https://arxiv.org/pdf/1905.05475.pdf) |
 
 
 
