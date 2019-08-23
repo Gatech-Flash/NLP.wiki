@@ -22,7 +22,6 @@
 | | | Bi-Directional Differentiable Input Reconstruction for Low-Resource Neural Machine Translation [pdf](https://arxiv.org/abs/1811.01116) |
 | | | A Compact and Language-Sensitive Multilingual Translation Method [pdf](https://www.aclweb.org/anthology/P19-1117/) |
 | | | Addressing word-order Divergence in Multilingual Neural Machine Translation for extremely Low Resource Languages [pdf](https://arxiv.org/abs/1811.00383) |
-| | | Addressing word-order Divergence in Multilingual Neural Machine Translation for extremely Low Resource Languages [pdf](https://arxiv.org/pdf/1907.05019.pdf)|
 | | | Target Conditioned Sampling: Optimizing Data Selection for Multilingual Neural Machine Translation [pdf](https://arxiv.org/abs/1905.08212) |
 | | | Density Matching for Bilingual Word Embedding [pdf](https://arxiv.org/abs/1904.02343) |
 | | | Shared-Private Bilingual Word Embeddings for Neural Machine Translation [pdf](https://arxiv.org/abs/1906.03100) |
