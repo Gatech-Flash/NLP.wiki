@@ -13,6 +13,7 @@
 |-----|---|---|
 |08/28| Haoming Jiang | Universal Neural Machine Translation for Extremely Low Resource Languages [pdf](https://www.aclweb.org/anthology/N18-1032) |
 | | | Meta-Learning for Low-Resource Neural Machine Translation [pdf](https://arxiv.org/abs/1808.08437) |
+| | | Multilingual Neural Machine Translation with Language Clustering [pdf](https://arxiv.org/abs/1908.09324) |
 | | | Phrase-Based & Neural Unsupervised Machine Translation [pdf](https://arxiv.org/abs/1804.07755) |
 | | | Rapid Adaptation of Neural Machine Translation to New Languages [pdf](https://arxiv.org/abs/1808.04189) |
 | | | Learning to Actively Learn Neural Machine Translation [pdf](https://www.aclweb.org/anthology/K18-1033/) |
