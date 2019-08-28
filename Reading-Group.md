@@ -12,7 +12,7 @@
 |Date | Moderator | Topic / Paper |
 |-----|---|---|
 |08/28| Haoming Jiang | Universal Neural Machine Translation for Extremely Low Resource Languages [pdf](https://www.aclweb.org/anthology/N18-1032) |
-|08/28| Lingkai Kong | Augmenting Neural Networks with First-order Logic (ACL'19) [pdf](https://arxiv.org/abs/1906.06298) |
+|08/28| Lingkai Kong | Augmenting Neural Networks with First-order Logic (ACL'19) [pdf](https://arxiv.org/abs/1906.06298)  Harnessing Deep Neural Networks with Logic Rules (ACL'16) [pdf] (https://arxiv.org/abs/1603.06318)|
 |09/04|  Yue Yu | Learning Named Entity Tagger using Domain-Specific Dictionary (EMNLP'18) [pdf](https://arxiv.org/abs/1809.03599) |
 |09/11| Yi Rong | Meta-Learning for Low-Resource Neural Machine Translation [pdf](https://arxiv.org/abs/1808.08437) |
 | | | Multilingual Neural Machine Translation with Language Clustering [pdf](https://arxiv.org/abs/1908.09324) |
