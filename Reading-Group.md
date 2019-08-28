@@ -20,7 +20,7 @@
 | 09/11 | Chen Liang | Rapid Adaptation of Neural Machine Translation to New Languages [pdf](https://arxiv.org/abs/1808.04189) |
 | | | Low-Resource Name Tagging Learned with Weakly Labeled Data (EMNLP'19) [pdf](https://arxiv.org/abs/1908.09659) |
 | | | Learning to Actively Learn Neural Machine Translation [pdf](https://www.aclweb.org/anthology/K18-1033/) |
-| | | Massively Multilingual Neural Machine Translation [pdf](https://arxiv.org/pdf/1903.00089.pdf) |
+|09/18 |Siawpeng Er | Massively Multilingual Neural Machine Translation [pdf](https://arxiv.org/pdf/1903.00089.pdf) |
 | | | Three Strategies to Improve One-to-Many Multilingual Translation [pdf](https://www.aclweb.org/anthology/D18-1326) |
 | | | Effective Cross-lingual Transfer of Neural Machine Translation Models without Shared Vocabularies [pdf](https://arxiv.org/pdf/1905.05475.pdf) |
 | | | Bi-Directional Differentiable Input Reconstruction for Low-Resource Neural Machine Translation [pdf](https://arxiv.org/abs/1811.01116) |
