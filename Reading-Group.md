@@ -13,12 +13,12 @@
 |-----|---|---|
 |08/28| Haoming Jiang | Universal Neural Machine Translation for Extremely Low Resource Languages [pdf](https://www.aclweb.org/anthology/N18-1032) |
 |08/28| Lingkai Kong | Topic: Learning with Domain Knowledge |
-|09/04|  Yue Yu | Learning Named Entity Tagger using Domain-Specific Dictionary (EMNLP'18) [[pdf]](https://arxiv.org/abs/1809.03599) |
+|09/04|  Yue Yu | Learning Named Entity Tagger using Domain-Specific Dictionary (EMNLP'18) [pdf](https://arxiv.org/abs/1809.03599) |
 |09/11| Yi Rong | Meta-Learning for Low-Resource Neural Machine Translation [pdf](https://arxiv.org/abs/1808.08437) |
 | | | Multilingual Neural Machine Translation with Language Clustering [pdf](https://arxiv.org/abs/1908.09324) |
 | | | Phrase-Based & Neural Unsupervised Machine Translation [pdf](https://arxiv.org/abs/1804.07755) |
 | 09/11 | Chen Liang | Rapid Adaptation of Neural Machine Translation to New Languages [pdf](https://arxiv.org/abs/1808.04189) |
-| | | Low-Resource Name Tagging Learned with Weakly Labeled Data (EMNLP'19) [[pdf]](https://arxiv.org/abs/1908.09659) |
+| | | Low-Resource Name Tagging Learned with Weakly Labeled Data (EMNLP'19) [pdf](https://arxiv.org/abs/1908.09659) |
 | | | Learning to Actively Learn Neural Machine Translation [pdf](https://www.aclweb.org/anthology/K18-1033/) |
 | | | Massively Multilingual Neural Machine Translation [pdf](https://arxiv.org/pdf/1903.00089.pdf) |
 | | | Three Strategies to Improve One-to-Many Multilingual Translation [pdf](https://www.aclweb.org/anthology/D18-1326) |
