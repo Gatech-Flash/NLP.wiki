@@ -15,7 +15,7 @@
 |08/28| Lingkai Kong | Augmenting Neural Networks with First-order Logic (ACL'19) [pdf](https://arxiv.org/abs/1906.06298)  Harnessing Deep Neural Networks with Logic Rules (ACL'16) [pdf](https://arxiv.org/abs/1603.06318) |
 |09/04|  Yue Yu | Learning Named Entity Tagger using Domain-Specific Dictionary (EMNLP'18) [pdf](https://arxiv.org/abs/1809.03599) |
 |09/04| Yi Rong | Meta-Learning for Low-Resource Neural Machine Translation [pdf](https://arxiv.org/abs/1808.08437) |
-| 09/11| Rui Feng| Towards a Deep and Unified Understanding of Deep Neural Models in NLP |
+| 09/11| Rui Feng| Deep Compositional Question Answering with Neural Module Networks [pdf](https://arxiv.org/pdf/1511.02799.pdf) |
 | | | Multilingual Neural Machine Translation with Language Clustering [pdf](https://arxiv.org/abs/1908.09324) |
 | 09/11 | Chen Liang | Phrase-Based & Neural Unsupervised Machine Translation [pdf](https://arxiv.org/abs/1804.07755) |
 | | | Rapid Adaptation of Neural Machine Translation to New Languages [pdf](https://arxiv.org/abs/1808.04189) |
