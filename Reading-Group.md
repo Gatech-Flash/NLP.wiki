@@ -18,6 +18,7 @@
 | 09/11| Rui Feng| Deep Compositional Question Answering with Neural Module Networks [pdf](https://arxiv.org/pdf/1511.02799.pdf) |
 | | | Multilingual Neural Machine Translation with Language Clustering [pdf](https://arxiv.org/abs/1908.09324) |
 | 09/11 | Chen Liang | Phrase-Based & Neural Unsupervised Machine Translation [pdf](https://arxiv.org/abs/1804.07755) |
+| 09/25 | Yan Li | Transformer Dissection: An Unified Understanding for Transformer's Attention via the Lens of Kernel [pdf] (https://arxiv.org/abs/1908.11775) |
 | | | Rapid Adaptation of Neural Machine Translation to New Languages [pdf](https://arxiv.org/abs/1808.04189) |
 | | | Low-Resource Name Tagging Learned with Weakly Labeled Data (EMNLP'19) [pdf](https://arxiv.org/abs/1908.09659) |
 | | | Learning to Actively Learn Neural Machine Translation [pdf](https://www.aclweb.org/anthology/K18-1033/) |
