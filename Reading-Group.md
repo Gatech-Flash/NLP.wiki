@@ -23,7 +23,7 @@
 | | | Learning to Actively Learn Neural Machine Translation [pdf](https://www.aclweb.org/anthology/K18-1033/) |
 |09/18 |Siawpeng Er | Massively Multilingual Neural Machine Translation [pdf](https://arxiv.org/pdf/1903.00089.pdf) |
 | 09/25 | Yan Li | Transformer Dissection: An Unified Understanding for Transformer's Attention via the Lens of Kernel [pdf](https://arxiv.org/pdf/1908.11775.pdf) |
-| | | Three Strategies to Improve One-to-Many Multilingual Translation [pdf](https://www.aclweb.org/anthology/D18-1326) |
+|10/09 |Siawpeng Er | Three Strategies to Improve One-to-Many Multilingual Translation [pdf](https://www.aclweb.org/anthology/D18-1326) |
 | | | Effective Cross-lingual Transfer of Neural Machine Translation Models without Shared Vocabularies [pdf](https://arxiv.org/pdf/1905.05475.pdf) |
 | | | Bi-Directional Differentiable Input Reconstruction for Low-Resource Neural Machine Translation [pdf](https://arxiv.org/abs/1811.01116) |
 | 09/25 | Simiao Zuo | A Compact and Language-Sensitive Multilingual Translation Method [pdf](https://www.aclweb.org/anthology/P19-1117/) |
