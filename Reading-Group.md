@@ -18,7 +18,7 @@
 | 09/11| Rui Feng| Deep Compositional Question Answering with Neural Module Networks [pdf](https://arxiv.org/pdf/1511.02799.pdf) |
 | 09/11 | Chen Liang | Phrase-Based & Neural Unsupervised Machine Translation [pdf](https://arxiv.org/abs/1804.07755) |
 | 10/02 | Yue Yu| Neural Rule Grounding for Low-Resource Relation Extraction (arXiv preprint 1909.02177) [pdf](https://arxiv.org/pdf/1909.02177)|
-| 10/02 | Lingkai Kong | The Neuro-Symbolic Concept Learner: Interpreting Scenes, Words, and Sentences From Natural Supervision [pdf] (https://arxiv.org/pdf/1904.12584.pdf) |
+| 10/02 | Lingkai Kong | The Neuro-Symbolic Concept Learner: Interpreting Scenes, Words, and Sentences From Natural Supervision [pdf](https://arxiv.org/pdf/1904.12584.pdf) |
 | | | Multilingual Neural Machine Translation with Language Clustering [pdf](https://arxiv.org/abs/1908.09324) |
 | | | Rapid Adaptation of Neural Machine Translation to New Languages [pdf](https://arxiv.org/abs/1808.04189) |
 | | | Low-Resource Name Tagging Learned with Weakly Labeled Data (EMNLP'19) [pdf](https://arxiv.org/abs/1908.09659) |
