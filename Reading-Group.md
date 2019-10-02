@@ -29,7 +29,6 @@
 |10/16 |Siawpeng Er | Three Strategies to Improve One-to-Many Multilingual Translation [pdf](https://www.aclweb.org/anthology/D18-1326) |
 | | | Effective Cross-lingual Transfer of Neural Machine Translation Models without Shared Vocabularies [pdf](https://arxiv.org/pdf/1905.05475.pdf) |
 | | | Bi-Directional Differentiable Input Reconstruction for Low-Resource Neural Machine Translation [pdf](https://arxiv.org/abs/1811.01116) |
-
 | | | Addressing word-order Divergence in Multilingual Neural Machine Translation for extremely Low Resource Languages [pdf](https://arxiv.org/abs/1811.00383) |
 | | | Massively Multilingual Neural Machine Translation in the Wild: Findings and Challenges [pdf](https://arxiv.org/pdf/1907.05019.pdf)|
 | | | Target Conditioned Sampling: Optimizing Data Selection for Multilingual Neural Machine Translation [pdf](https://arxiv.org/abs/1905.08212) |
