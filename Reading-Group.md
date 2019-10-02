@@ -17,18 +17,19 @@
 |09/04| Yi Rong | Meta-Learning for Low-Resource Neural Machine Translation [pdf](https://arxiv.org/abs/1808.08437) |
 | 09/11| Rui Feng| Deep Compositional Question Answering with Neural Module Networks [pdf](https://arxiv.org/pdf/1511.02799.pdf) |
 | 09/11 | Chen Liang | Phrase-Based & Neural Unsupervised Machine Translation [pdf](https://arxiv.org/abs/1804.07755) |
+|09/18 |Siawpeng Er | Massively Multilingual Neural Machine Translation [pdf](https://arxiv.org/pdf/1903.00089.pdf) |
+| 09/25 | Yan Li | Transformer Dissection: An Unified Understanding for Transformer's Attention via the Lens of Kernel [pdf](https://arxiv.org/pdf/1908.11775.pdf) |
+| 09/25 | Simiao Zuo | A Compact and Language-Sensitive Multilingual Translation Method [pdf](https://www.aclweb.org/anthology/P19-1117/) |
 | 10/02 | Yue Yu| Neural Rule Grounding for Low-Resource Relation Extraction (arXiv preprint 1909.02177) [pdf](https://arxiv.org/pdf/1909.02177)|
 | 10/02 | Lingkai Kong | The Neuro-Symbolic Concept Learner: Interpreting Scenes, Words, and Sentences From Natural Supervision [pdf](https://arxiv.org/pdf/1904.12584.pdf) |
 | | | Multilingual Neural Machine Translation with Language Clustering [pdf](https://arxiv.org/abs/1908.09324) |
 | | | Rapid Adaptation of Neural Machine Translation to New Languages [pdf](https://arxiv.org/abs/1808.04189) |
 | | | Low-Resource Name Tagging Learned with Weakly Labeled Data (EMNLP'19) [pdf](https://arxiv.org/abs/1908.09659) |
 | | | Learning to Actively Learn Neural Machine Translation [pdf](https://www.aclweb.org/anthology/K18-1033/) |
-|09/18 |Siawpeng Er | Massively Multilingual Neural Machine Translation [pdf](https://arxiv.org/pdf/1903.00089.pdf) |
-| 09/25 | Yan Li | Transformer Dissection: An Unified Understanding for Transformer's Attention via the Lens of Kernel [pdf](https://arxiv.org/pdf/1908.11775.pdf) |
 |10/16 |Siawpeng Er | Three Strategies to Improve One-to-Many Multilingual Translation [pdf](https://www.aclweb.org/anthology/D18-1326) |
 | | | Effective Cross-lingual Transfer of Neural Machine Translation Models without Shared Vocabularies [pdf](https://arxiv.org/pdf/1905.05475.pdf) |
 | | | Bi-Directional Differentiable Input Reconstruction for Low-Resource Neural Machine Translation [pdf](https://arxiv.org/abs/1811.01116) |
-| 09/25 | Simiao Zuo | A Compact and Language-Sensitive Multilingual Translation Method [pdf](https://www.aclweb.org/anthology/P19-1117/) |
+
 | | | Addressing word-order Divergence in Multilingual Neural Machine Translation for extremely Low Resource Languages [pdf](https://arxiv.org/abs/1811.00383) |
 | | | Massively Multilingual Neural Machine Translation in the Wild: Findings and Challenges [pdf](https://arxiv.org/pdf/1907.05019.pdf)|
 | | | Target Conditioned Sampling: Optimizing Data Selection for Multilingual Neural Machine Translation [pdf](https://arxiv.org/abs/1905.08212) |
