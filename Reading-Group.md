@@ -1,7 +1,7 @@
 
 **Time**: 12:00 PM - 13:00 PM Wed
 
-**Location**: Klaus 1315
+**Location**: Klaus 3402
 
 ## Topic
 
