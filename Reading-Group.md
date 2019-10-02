@@ -22,6 +22,7 @@
 | 09/25 | Simiao Zuo | A Compact and Language-Sensitive Multilingual Translation Method [pdf](https://www.aclweb.org/anthology/P19-1117/) |
 | 10/02 | Yue Yu| Neural Rule Grounding for Low-Resource Relation Extraction (arXiv preprint 1909.02177) [pdf](https://arxiv.org/pdf/1909.02177)|
 | 10/02 | Lingkai Kong | The Neuro-Symbolic Concept Learner: Interpreting Scenes, Words, and Sentences From Natural Supervision [pdf](https://arxiv.org/pdf/1904.12584.pdf) |
+| 10/09 | Chen Liang | RoBERTa: A Robustly Optimized BERT Pretraining Approach [pdf](https://arxiv.org/abs/1907.11692) & ALBERT: A Lite BERT for Self-supervised Learning of Language Representations [pdf](https://arxiv.org/abs/1909.11942)|
 | | | Multilingual Neural Machine Translation with Language Clustering [pdf](https://arxiv.org/abs/1908.09324) |
 | | | Rapid Adaptation of Neural Machine Translation to New Languages [pdf](https://arxiv.org/abs/1808.04189) |
 | | | Low-Resource Name Tagging Learned with Weakly Labeled Data (EMNLP'19) [pdf](https://arxiv.org/abs/1908.09659) |
