@@ -8,6 +8,7 @@
 *I just list some related papers, you are welcome to present your own papers and post other related papers*
 
 **BERT**
+
 ICLR 2020 BERT submission: [link](https://github.com/Gatech-Flash/NLP/wiki/BERT-ICLR-2020)
 
 **Low Resource NLP**
