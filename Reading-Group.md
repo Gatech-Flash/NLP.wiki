@@ -24,6 +24,7 @@
 | 10/02 | Lingkai Kong | The Neuro-Symbolic Concept Learner: Interpreting Scenes, Words, and Sentences From Natural Supervision [pdf](https://arxiv.org/pdf/1904.12584.pdf) |
 | 10/09 | Chen Liang | RoBERTa: A Robustly Optimized BERT Pretraining Approach [pdf](https://arxiv.org/abs/1907.11692) & ALBERT: A Lite BERT for Self-supervised Learning of Language Representations [pdf](https://arxiv.org/abs/1909.11942)|
 | 10/09 |Siawpeng Er | Six Challenges for Neural Machine Translation [pdf](https://arxiv.org/pdf/1706.03872.pdf) |
+| 10/16 | Haoming Jiang | Extreme Language Model Compression with Optimal Subwords and Shared Projections [pdf](https://arxiv.org/pdf/1909.11687.pdf) |
 | | | Multilingual Neural Machine Translation with Language Clustering [pdf](https://arxiv.org/abs/1908.09324) |
 | | | Rapid Adaptation of Neural Machine Translation to New Languages [pdf](https://arxiv.org/abs/1808.04189) |
 | | | Low-Resource Name Tagging Learned with Weakly Labeled Data (EMNLP'19) [pdf](https://arxiv.org/abs/1908.09659) |
