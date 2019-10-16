@@ -1,3 +1,5 @@
+There are many other related submissions on ICLR 2020. I only choose the ones that I think are the most interesting.
+
 BERT compression:
 
 - MobileBERT: Task-Agnostic Compression of BERT by Progressive Knowledge Transfer [pdf](https://openreview.net/forum?id=SJxjVaNKwB)
