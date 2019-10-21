@@ -22,7 +22,7 @@ Improving BERT and GLUE SoA:
 - FreeLB: Enhanced Adversarial Training for Language Understanding [pdf](https://openreview.net/forum?id=BygzbyHFvB)
 - ELECTRA: Pre-training Text Encoders as Discriminators Rather Than Generators [pdf](https://openreview.net/forum?id=r1xMH1BtvB)
 - HUBERT Untangles BERT to Improve Transfer across NLP Tasks [pdf](https://openreview.net/forum?id=HJxnM1rFvr)
-Understanding and Improving Information Transfer in Multi-Task Learning [pdf](https://openreview.net/forum?id=SylzhkBtDB)
+- Understanding and Improving Information Transfer in Multi-Task Learning [pdf](https://openreview.net/forum?id=SylzhkBtDB)
 
 BERT for Long Document:
 - Blockwise Self-Attention for Long Document Understanding [pdf](https://openreview.net/forum?id=H1gpET4YDB)
