@@ -29,6 +29,7 @@ ICLR 2020 BERT submission: [link](https://github.com/Gatech-Flash/NLP/wiki/BERT-
 | 10/09 | Chen Liang | RoBERTa: A Robustly Optimized BERT Pretraining Approach [pdf](https://arxiv.org/abs/1907.11692) & ALBERT: A Lite BERT for Self-supervised Learning of Language Representations [pdf](https://arxiv.org/abs/1909.11942)|
 | 10/09 |Siawpeng Er | Six Challenges for Neural Machine Translation [pdf](https://arxiv.org/pdf/1706.03872.pdf) |
 | 10/16 | Haoming Jiang | Extreme Language Model Compression with Optimal Subwords and Shared Projections [pdf](https://arxiv.org/pdf/1909.11687.pdf) |
+| 10/23| Simiao Zuo| Shared-Private Bilingual Word Embeddings for Neural Machine Translation [pdf](https://arxiv.org/abs/1906.03100) |
 | | | Multilingual Neural Machine Translation with Language Clustering [pdf](https://arxiv.org/abs/1908.09324) |
 | | | Rapid Adaptation of Neural Machine Translation to New Languages [pdf](https://arxiv.org/abs/1808.04189) |
 | | | Low-Resource Name Tagging Learned with Weakly Labeled Data (EMNLP'19) [pdf](https://arxiv.org/abs/1908.09659) |
@@ -40,7 +41,6 @@ ICLR 2020 BERT submission: [link](https://github.com/Gatech-Flash/NLP/wiki/BERT-
 | | | Massively Multilingual Neural Machine Translation in the Wild: Findings and Challenges [pdf](https://arxiv.org/pdf/1907.05019.pdf)|
 | | | Target Conditioned Sampling: Optimizing Data Selection for Multilingual Neural Machine Translation [pdf](https://arxiv.org/abs/1905.08212) |
 | |  Yujia Xie | Density Matching for Bilingual Word Embedding [pdf](https://arxiv.org/abs/1904.02343) |
-| | | Shared-Private Bilingual Word Embeddings for Neural Machine Translation [pdf](https://arxiv.org/abs/1906.03100) |
 | | | Transfer Learning in Multilingual Neural Machine Translation with Dynamic Vocabulary [pdf](https://arxiv.org/abs/1811.01137) |
 | | | Adapting Multilingual NMT to Extremely Low Resource Languages FBK’s Participation in the Basque-English Low-Resource MT Task, IWSLT 2018 [pdf](https://www.researchgate.net/profile/Surafel_Melaku_Lakew/publication/328542521_Adapting_Multilingual_NMT_to_Extremely_Low_Resource_Languages_FBK's_Participation_in_the_Basque-English_Low-Resource_MT_Task_IWSLT_2018/links/5bdcab504585150b2b996f72/Adapting-Multilingual-NMT-to-Extremely-Low-Resource-Languages-FBKs-Participation-in-the-Basque-English-Low-Resource-MT-Task-IWSLT-2018.pdf) |
 | | | Multi-Source Cross-Lingual Model Transfer: Learning What to Share [pdf](https://arxiv.org/abs/1810.03552) |
