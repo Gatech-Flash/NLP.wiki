@@ -40,7 +40,7 @@ ICLR 2020 BERT submission: [link](https://github.com/Gatech-Flash/NLP/wiki/BERT-
 | | | Addressing word-order Divergence in Multilingual Neural Machine Translation for extremely Low Resource Languages [pdf](https://arxiv.org/abs/1811.00383) |
 | | | Massively Multilingual Neural Machine Translation in the Wild: Findings and Challenges [pdf](https://arxiv.org/pdf/1907.05019.pdf)|
 | | | Target Conditioned Sampling: Optimizing Data Selection for Multilingual Neural Machine Translation [pdf](https://arxiv.org/abs/1905.08212) |
-| |  Yujia Xie | Density Matching for Bilingual Word Embedding [pdf](https://arxiv.org/abs/1904.02343) |
+| | | Density Matching for Bilingual Word Embedding [pdf](https://arxiv.org/abs/1904.02343) |
 | | | Transfer Learning in Multilingual Neural Machine Translation with Dynamic Vocabulary [pdf](https://arxiv.org/abs/1811.01137) |
 | | | Adapting Multilingual NMT to Extremely Low Resource Languages FBK’s Participation in the Basque-English Low-Resource MT Task, IWSLT 2018 [pdf](https://www.researchgate.net/profile/Surafel_Melaku_Lakew/publication/328542521_Adapting_Multilingual_NMT_to_Extremely_Low_Resource_Languages_FBK's_Participation_in_the_Basque-English_Low-Resource_MT_Task_IWSLT_2018/links/5bdcab504585150b2b996f72/Adapting-Multilingual-NMT-to-Extremely-Low-Resource-Languages-FBKs-Participation-in-the-Basque-English-Low-Resource-MT-Task-IWSLT-2018.pdf) |
 | | | Multi-Source Cross-Lingual Model Transfer: Learning What to Share [pdf](https://arxiv.org/abs/1810.03552) |
