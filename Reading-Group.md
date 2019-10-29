@@ -13,6 +13,12 @@ ICLR 2020 BERT submission: [link](https://github.com/Gatech-Flash/NLP/wiki/BERT-
 
 **Low Resource NLP**
 
+**NER**
+
+**Machine Translation**
+
+## Schedule
+
 |Date | Moderator | Topic / Paper |
 |-----|---|---|
 |08/28| Haoming Jiang | Universal Neural Machine Translation for Extremely Low Resource Languages [pdf](https://www.aclweb.org/anthology/N18-1032) |
