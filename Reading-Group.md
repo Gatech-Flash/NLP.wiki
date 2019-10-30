@@ -37,7 +37,7 @@ ICLR 2020 BERT submission: [link](https://github.com/Gatech-Flash/NLP/wiki/BERT-
 | 10/16 | Haoming Jiang | Extreme Language Model Compression with Optimal Subwords and Shared Projections [pdf](https://arxiv.org/pdf/1909.11687.pdf) |
 | 10/23| Simiao Zuo| Shared-Private Bilingual Word Embeddings for Neural Machine Translation [pdf](https://arxiv.org/pdf/1909.11764.pdf) |
 | 10/23| Yan Li| FREELB: ENHANCED ADVERSARIAL TRAINING FOR LANGUAGE UNDERSTANDING [pdf](https://arxiv.org/abs/1906.03100) |
-| 10/30| Haoming Jiang| Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer [pdf](https://arxiv.org/pdf/1910.10683.pdf) |
+| 10/30| Haoming Jiang| Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer [pdf](https://arxiv.org/pdf/1910.10683.pdf) [slides](https://hmjianggatech.github.io/files/T5.pdf) |
 |10/30| Lingkai Kong| Low Resource Name Tagging Learned with Weakly Labeled Data (EMNLP'19) [pdf](https://arxiv.org/abs/1908.09659)|
 | | | Multilingual Neural Machine Translation with Language Clustering [pdf](https://arxiv.org/abs/1908.09324) |
 | | | Rapid Adaptation of Neural Machine Translation to New Languages [pdf](https://arxiv.org/abs/1808.04189) |
