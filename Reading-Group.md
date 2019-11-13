@@ -33,7 +33,7 @@ ICLR 2020 BERT submission: [link](https://github.com/Gatech-Flash/NLP/wiki/BERT-
 | 10/02 | Yue Yu| Neural Rule Grounding for Low-Resource Relation Extraction (arXiv preprint 1909.02177) [pdf](https://arxiv.org/pdf/1909.02177)|
 | 10/02 | Lingkai Kong | The Neuro-Symbolic Concept Learner: Interpreting Scenes, Words, and Sentences From Natural Supervision [pdf](https://arxiv.org/pdf/1904.12584.pdf) |
 | 10/09 | Chen Liang | RoBERTa: A Robustly Optimized BERT Pretraining Approach [pdf](https://arxiv.org/abs/1907.11692) & ALBERT: A Lite BERT for Self-supervised Learning of Language Representations [pdf](https://arxiv.org/abs/1909.11942)|
-| 10/09 |Siawpeng Er | Six Challenges for Neural Machine Translation [pdf](https://arxiv.org/pdf/1706.03872.pdf) |
+| 10/09 |Siawpeng Er | Six Challenges for Neural Machine Translation [pdf](https://arxiv.org/pdf/1706.03872.pdf) & Three Strategies to Improve One-to-Many Multilingual Translation [pdf](https://www.aclweb.org/anthology/D18-1326)|
 | 10/16 | Haoming Jiang | Extreme Language Model Compression with Optimal Subwords and Shared Projections [pdf](https://arxiv.org/pdf/1909.11687.pdf) |
 | 10/23| Simiao Zuo| Shared-Private Bilingual Word Embeddings for Neural Machine Translation [pdf](https://arxiv.org/pdf/1909.11764.pdf) |
 | 10/23| Yan Li| FREELB: ENHANCED ADVERSARIAL TRAINING FOR LANGUAGE UNDERSTANDING [pdf](https://arxiv.org/abs/1906.03100) |
@@ -43,7 +43,6 @@ ICLR 2020 BERT submission: [link](https://github.com/Gatech-Flash/NLP/wiki/BERT-
 | | | Rapid Adaptation of Neural Machine Translation to New Languages [pdf](https://arxiv.org/abs/1808.04189) |
 | | | Low-Resource Name Tagging Learned with Weakly Labeled Data (EMNLP'19) [pdf](https://arxiv.org/abs/1908.09659) |
 | | | Learning to Actively Learn Neural Machine Translation [pdf](https://www.aclweb.org/anthology/K18-1033/) |
-| | | Three Strategies to Improve One-to-Many Multilingual Translation [pdf](https://www.aclweb.org/anthology/D18-1326) |
 | | | Effective Cross-lingual Transfer of Neural Machine Translation Models without Shared Vocabularies [pdf](https://arxiv.org/pdf/1905.05475.pdf) |
 | | | Bi-Directional Differentiable Input Reconstruction for Low-Resource Neural Machine Translation [pdf](https://arxiv.org/abs/1811.01116) |
 | | | Addressing word-order Divergence in Multilingual Neural Machine Translation for extremely Low Resource Languages [pdf](https://arxiv.org/abs/1811.00383) |
