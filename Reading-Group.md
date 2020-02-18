@@ -17,7 +17,15 @@ ICLR 2020 BERT submission: [link](https://github.com/Gatech-Flash/NLP/wiki/BERT-
 
 **Machine Translation**
 
-## Schedule
+## Schedule -- 2020 Spring 
+
+|Date | Moderator | Topic / Paper |
+|-----|---|---|
+|02/19| Jiacheng Yang | Deep Reinforcement Learning for Dialogue Generation [pdf](https://arxiv.org/abs/1606.01541) |
+
+
+
+## Schedule -- 2019 Fall
 
 |Date | Moderator | Topic / Paper |
 |-----|---|---|
