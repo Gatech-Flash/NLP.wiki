@@ -22,6 +22,7 @@ ICLR 2020 BERT submission: [link](https://github.com/Gatech-Flash/NLP/wiki/BERT-
 |Date | Moderator | Topic / Paper |
 |-----|---|---|
 |02/19| Jiacheng Yang | Deep Reinforcement Learning for Dialogue Generation [pdf](https://arxiv.org/abs/1606.01541) |
+|02/26| Yujia Xie | Sequence-to-Sequence Learning as Beam-Search Optimization [pdf](https://arxiv.org/abs/1606.02960) |
 
 
 
@@ -60,7 +61,6 @@ ICLR 2020 BERT submission: [link](https://github.com/Gatech-Flash/NLP/wiki/BERT-
 | | | Transfer Learning in Multilingual Neural Machine Translation with Dynamic Vocabulary [pdf](https://arxiv.org/abs/1811.01137) |
 | | | Adapting Multilingual NMT to Extremely Low Resource Languages FBK’s Participation in the Basque-English Low-Resource MT Task, IWSLT 2018 [pdf](https://www.researchgate.net/profile/Surafel_Melaku_Lakew/publication/328542521_Adapting_Multilingual_NMT_to_Extremely_Low_Resource_Languages_FBK's_Participation_in_the_Basque-English_Low-Resource_MT_Task_IWSLT_2018/links/5bdcab504585150b2b996f72/Adapting-Multilingual-NMT-to-Extremely-Low-Resource-Languages-FBKs-Participation-in-the-Basque-English-Low-Resource-MT-Task-IWSLT-2018.pdf) |
 | | | Multi-Source Cross-Lingual Model Transfer: Learning What to Share [pdf](https://arxiv.org/abs/1810.03552) |
-
 
 
 
