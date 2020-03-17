@@ -26,6 +26,7 @@ ICLR 2020 BERT submission: [link](https://github.com/Gatech-Flash/NLP/wiki/BERT-
 |02/26| Yue Yu | NLNL: Negative Learning for Noisy Labels (ICCV'19) [pdf](http://openaccess.thecvf.com/content_ICCV_2019/papers/Kim_NLNL_Negative_Learning_for_Noisy_Labels_ICCV_2019_paper.pdf) |
 |03/11| Chen Liang | Reformer: The Efficient Transformer [pdf](https://openreview.net/forum?id=rkgNKkHtvB) |
 |03/11| Zhehui Chen |On Feature Normalization and Data Augmentation [pdf](https://arxiv.org/pdf/2002.11102.pdf)|
+||Siawpeng Er | Depth-Adaptive Transformer [pdf](https://arxiv.org/pdf/1910.10073.pdf)|
 
 ## Schedule -- 2019 Fall
 
