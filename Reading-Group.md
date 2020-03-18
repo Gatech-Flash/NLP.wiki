@@ -24,6 +24,7 @@ ICLR 2020 BERT submission: [link](https://github.com/Gatech-Flash/NLP/wiki/BERT-
 |02/19| Jiacheng Yang | Deep Reinforcement Learning for Dialogue Generation [pdf](https://arxiv.org/abs/1606.01541) |
 |02/26| Yujia Xie | Sequence-to-Sequence Learning as Beam-Search Optimization [pdf](https://arxiv.org/abs/1606.02960) |
 |02/26| Yue Yu | NLNL: Negative Learning for Noisy Labels (ICCV'19) [pdf](http://openaccess.thecvf.com/content_ICCV_2019/papers/Kim_NLNL_Negative_Learning_for_Noisy_Labels_ICCV_2019_paper.pdf) |
+|03/04| Haoming Jiang |SMART: Robust and Efficient Fine-Tuning for Pre-trained Natural Language Models through Principled Regularized Optimization [pdf](https://arxiv.org/abs/1911.03437)|
 |03/11| Chen Liang | Reformer: The Efficient Transformer [pdf](https://openreview.net/forum?id=rkgNKkHtvB) |
 |03/11| Zhehui Chen |On Feature Normalization and Data Augmentation [pdf](https://arxiv.org/pdf/2002.11102.pdf)|
 |03/18|Siawpeng Er | Depth-Adaptive Transformer [pdf](https://arxiv.org/pdf/1910.10073.pdf)|
