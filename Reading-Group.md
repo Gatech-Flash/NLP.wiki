@@ -29,6 +29,7 @@ ICLR 2020 BERT submission: [link](https://github.com/Gatech-Flash/NLP/wiki/BERT-
 |03/11| Zhehui Chen |On Feature Normalization and Data Augmentation [pdf](https://arxiv.org/pdf/2002.11102.pdf)|
 |03/18|Siawpeng Er | Depth-Adaptive Transformer [pdf](https://arxiv.org/pdf/1910.10073.pdf)|
 |04/01| Haoming Jiang | BREAKING THE SOFTMAX BOTTLENECK: A HIGH-RANK RNN LANGUAGE MODEL [pdf](https://arxiv.org/abs/1711.03953)|
+|04/08| Yue Yu | Self-training with Noisy Student improves ImageNet classification [pdf](https://arxiv.org/pdf/1911.04252.pdf) |
 ||| Breaking the Softmax Bottleneck via Learnable Monotonic Pointwise Non-linearities [pdf](https://arxiv.org/abs/1902.08077)|
 ||| Sigsoftmax: Reanalysis of the Softmax Bottleneck Sekitoshi [pdf](https://arxiv.org/abs/1805.10829) |
 ||| Mixtape: Breaking the Softmax Bottleneck Efficiently [pdf](https://papers.nips.cc/paper/9723-mixtape-breaking-the-softmax-bottleneck-efficiently) |
