@@ -33,7 +33,7 @@ ICLR 2020 BERT submission: [link](https://github.com/Gatech-Flash/NLP/wiki/BERT-
 ||| Breaking the Softmax Bottleneck via Learnable Monotonic Pointwise Non-linearities [pdf](https://arxiv.org/abs/1902.08077)|
 ||| Sigsoftmax: Reanalysis of the Softmax Bottleneck Sekitoshi [pdf](https://arxiv.org/abs/1805.10829) |
 ||| Mixtape: Breaking the Softmax Bottleneck Efficiently [pdf](https://papers.nips.cc/paper/9723-mixtape-breaking-the-softmax-bottleneck-efficiently) |
-|04/29|Siawpeng Er | Longformer [pdf](https://arxiv.org/abs/2004.05150)|
+|04/29|Siawpeng Er | Longformer: The Long-Document Transformer [pdf](https://arxiv.org/abs/2004.05150)|
 
 
 ## Schedule -- 2019 Fall
