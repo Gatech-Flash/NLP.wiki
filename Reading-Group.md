@@ -37,6 +37,7 @@ ICLR 2020 BERT submission: [link](https://github.com/Gatech-Flash/NLP/wiki/BERT-
 || | How Does Batch Normalization Help Optimization? [pdf](https://arxiv.org/pdf/1805.11604.pdf) |
 || | Root Mean Square Layer Normalization [pdf](https://papers.nips.cc/paper/9403-root-mean-square-layer-normalization.pdf) |
 |04/29|Siawpeng Er | Longformer: The Long-Document Transformer [pdf](https://arxiv.org/abs/2004.05150)|
+|05/06|Yue Yu | Smooth Neighbors on Teacher Graphs for Semi-supervised Learning [pdf](https://arxiv.org/abs/1711.00258)|
 
 
 ## Schedule -- 2019 Fall
