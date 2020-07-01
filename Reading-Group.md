@@ -1,7 +1,7 @@
 
-**Time**: 12:00 PM - 13:00 PM Wed
+**Time**: 1:00 PM - 2:00 PM Wed
 
-**Location**: Klaus 1315
+**Location**: Klaus 1315 Online https://bluejeans.com/5341114422
 
 ## Topic
 
