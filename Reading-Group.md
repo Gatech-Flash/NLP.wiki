@@ -1,7 +1,7 @@
 
 **Time**: 1:00 PM - 2:00 PM Wed
 
-**Location**: Klaus 1315 Online https://bluejeans.com/5341114422
+**Location**:  Online https://bluejeans.com/5341114422
 
 ## Topic
 
@@ -17,7 +17,7 @@ ICLR 2020 BERT submission: [link](https://github.com/Gatech-Flash/NLP/wiki/BERT-
 
 **Machine Translation**
 
-## Schedule -- 2020 Fall
+## Schedule -- 2020 Summer
 
 |Date | Moderator | Topic / Paper |
 |-----|---|---|
