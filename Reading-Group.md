@@ -17,6 +17,16 @@ ICLR 2020 BERT submission: [link](https://github.com/Gatech-Flash/NLP/wiki/BERT-
 
 **Machine Translation**
 
+## Schedule -- 2020 Fall
+
+|Date | Moderator | Topic / Paper |
+|-----|---|---|
+|07/01| Haoming Jiang | How NOT To Evaluate Your Dialogue System: An Empirical Study of Unsupervised Evaluation Metrics for Dialogue Response Generation [pdf](https://arxiv.org/abs/1603.08023) |
+|  |  | Towards an Automatic Turing Test: Learning to Evaluate Dialogue Responses [pdf](https://arxiv.org/abs/1708.07149) |
+|  |  | Approximating Interactive Human Evaluation with Self-Play for Open-Domain Dialog Systems [pdf](https://arxiv.org/abs/1906.09308) |
+|  |  | Towards a Human-like Open-Domain Chatbot [pdf](https://arxiv.org/abs/2001.09977) |
+
+
 ## Schedule -- 2020 Spring 
 
 |Date | Moderator | Topic / Paper |
