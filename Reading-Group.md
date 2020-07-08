@@ -27,6 +27,7 @@ ICLR 2020 BERT submission: [link](https://github.com/Gatech-Flash/NLP/wiki/BERT-
 |  |  | Towards a Human-like Open-Domain Chatbot [pdf](https://arxiv.org/abs/2001.09977) |
 |07/01| Lingkai Kong | Uncertainty-aware Self-training for Text Classification with Few Labels [pdf](https://arxiv.org/abs/2006.15315) |
 || Siawpeng Er | Biomedical Entity Representations with Synonym Marginalization [pdf](https://arxiv.org/abs/2005.00239) |
+|07/08| Yinghao Li| Tree-structured Attention with Hierarchical Accumulation [pdf](https://arxiv.org/pdf/2002.08046.pdf) |
 
 ## Schedule -- 2020 Spring 
 
