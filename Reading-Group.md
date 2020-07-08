@@ -28,6 +28,11 @@ ICLR 2020 BERT submission: [link](https://github.com/Gatech-Flash/NLP/wiki/BERT-
 |07/01| Lingkai Kong | Uncertainty-aware Self-training for Text Classification with Few Labels [pdf](https://arxiv.org/abs/2006.15315) |
 || Siawpeng Er | Biomedical Entity Representations with Synonym Marginalization [pdf](https://arxiv.org/abs/2005.00239) |
 |07/08| Yinghao Li| Tree-structured Attention with Hierarchical Accumulation [pdf](https://arxiv.org/pdf/2002.08046.pdf) |
+|07/08| Chen Liang| Pay Less Attention with Lightweight and Dynamic Convolutions[pdf](https://arxiv.org/abs/1901.10430) |
+|| | Lite Transformer with Long-Short Range Attention[pdf](https://arxiv.org/abs/2004.11886) |
+|| | Synthesizer: Rethinking Self-Attention in Transformer Models[pdf](https://arxiv.org/abs/2005.00743) |
+|| | Hard-Coded Gaussian Attention for Neural Machine Translation[pdf](https://arxiv.org/abs/2005.00742) |
+
 
 ## Schedule -- 2020 Spring 
 
