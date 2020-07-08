@@ -25,6 +25,7 @@ ICLR 2020 BERT submission: [link](https://github.com/Gatech-Flash/NLP/wiki/BERT-
 |  |  | Towards an Automatic Turing Test: Learning to Evaluate Dialogue Responses [pdf](https://arxiv.org/abs/1708.07149) |
 |  |  | Approximating Interactive Human Evaluation with Self-Play for Open-Domain Dialog Systems [pdf](https://arxiv.org/abs/1906.09308) |
 |  |  | Towards a Human-like Open-Domain Chatbot [pdf](https://arxiv.org/abs/2001.09977) |
+|07/01| Lingkai Kong | Uncertainty-aware Self-training for Text Classification with Few Labels [pdf](https://arxiv.org/abs/2006.15315) |
 || Siawpeng Er | Biomedical Entity Representations with Synonym Marginalization [pdf](https://arxiv.org/abs/2005.00239) |
 
 ## Schedule -- 2020 Spring 
