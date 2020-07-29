@@ -34,6 +34,9 @@ ICLR 2020 BERT submission: [link](https://github.com/Gatech-Flash/NLP/wiki/BERT-
 || | Hard-Coded Gaussian Attention for Neural Machine Translation[pdf](https://arxiv.org/abs/2005.00742) |
 |07/22| Wendi Ren| BERT-of-Theseus: Compressing BERT by Progressive Module Replacing[pdf](https://arxiv.org/abs/2002.02925) |
 || | K-ADAPTER: Infusing Knowledge into Pre-Trained Models with Adapters[pdf](https://arxiv.org/pdf/2002.01808.pdf) |
+|07/29| Simiao Zuo| Tensorized Embedding Layers [pdf](https://arxiv.org/pdf/1901.10787.pdf) |
+|  |  | Multi-Head Attention: Collaborate Instead of Concatenate [pdf](https://arxiv.org/pdf/2006.16362.pdf) |
+|  |  | A Tensorized Transformer for Language Modeling [pdf](https://arxiv.org/pdf/1906.09777.pdf) |
 
 
 ## Schedule -- 2020 Spring 
