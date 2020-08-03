@@ -37,6 +37,10 @@ ICLR 2020 BERT submission: [link](https://github.com/Gatech-Flash/NLP/wiki/BERT-
 |07/29| Simiao Zuo| Tensorized Embedding Layers [pdf](https://arxiv.org/pdf/1901.10787.pdf) |
 |  |  | Multi-Head Attention: Collaborate Instead of Concatenate [pdf](https://arxiv.org/pdf/2006.16362.pdf) |
 |  |  | A Tensorized Transformer for Language Modeling [pdf](https://arxiv.org/pdf/1906.09777.pdf) |
+|07/29| Yue Yu| A Unified MRC Framework for Named Entity Recognition
+ [pdf](https://arxiv.org/pdf/1910.11476.pdf) |
+| |  | Description Based Text Classification with Reinforcement Learning
+ [pdf](https://arxiv.org/pdf/2002.03067.pdf) |
 
 
 ## Schedule -- 2020 Spring 
