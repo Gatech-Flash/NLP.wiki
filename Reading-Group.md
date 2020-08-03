@@ -39,7 +39,7 @@ ICLR 2020 BERT submission: [link](https://github.com/Gatech-Flash/NLP/wiki/BERT-
 |  |  | A Tensorized Transformer for Language Modeling [pdf](https://arxiv.org/pdf/1906.09777.pdf) |
 |07/29| Yue Yu| A Unified MRC Framework for Named Entity Recognition
  [pdf](https://arxiv.org/pdf/1910.11476.pdf) |
-| |  | Description Based Text Classification with Reinforcement Learning
+|  |  | Description Based Text Classification with Reinforcement Learning
  [pdf](https://arxiv.org/pdf/2002.03067.pdf) |
 
 
