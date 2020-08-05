@@ -39,6 +39,8 @@ ICLR 2020 BERT submission: [link](https://github.com/Gatech-Flash/NLP/wiki/BERT-
 |  |  | A Tensorized Transformer for Language Modeling [pdf](https://arxiv.org/pdf/1906.09777.pdf) |
 |07/29| Yue Yu| A Unified MRC Framework for Named Entity Recognition [pdf](https://arxiv.org/pdf/1910.11476.pdf) |
 |  |  | Description Based Text Classification with Reinforcement Learning [pdf](https://arxiv.org/pdf/2002.03067.pdf) |
+|08/05| Zhenghui Wang| TuckER: Tensor Factorization for Knowledge Graph Completion [pdf](https://www.aclweb.org/anthology/D19-1522.pdf) |
+|  |  | Generalizing Tensor Decomposition for N-ary Relational Knowledge Bases [pdf](https://arxiv.org/pdf/2007.03988.pdf) |
 
 
 ## Schedule -- 2020 Spring 
