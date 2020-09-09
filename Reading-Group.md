@@ -28,6 +28,7 @@ ICLR 2020 BERT submission: [link](https://github.com/Gatech-Flash/NLP/wiki/BERT-
 |07/01| Lingkai Kong | Uncertainty-aware Self-training for Text Classification with Few Labels [pdf](https://arxiv.org/abs/2006.15315) |
 || Siawpeng Er | Biomedical Entity Representations with Synonym Marginalization [pdf](https://arxiv.org/abs/2005.00239) |
 || | Hopfield Network is All You Need [pdf](https://arxiv.org/pdf/2008.02217.pdf) |
+|09/08| | Unsupervised Alignment-based Iterative Evidence Retrieval for Multi-hop Question Answering [pdf](https://arxiv.org/pdf/2005.01218.pdf) |
 |07/08| Yinghao Li| Tree-structured Attention with Hierarchical Accumulation [pdf](https://arxiv.org/pdf/2002.08046.pdf) |
 |07/08| Chen Liang| Pay Less Attention with Lightweight and Dynamic Convolutions[pdf](https://arxiv.org/abs/1901.10430) |
 || | Lite Transformer with Long-Short Range Attention[pdf](https://arxiv.org/abs/2004.11886) |
