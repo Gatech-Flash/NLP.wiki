@@ -17,6 +17,12 @@ ICLR 2020 BERT submission: [link](https://github.com/Gatech-Flash/NLP/wiki/BERT-
 
 **Machine Translation**
 
+## Schedule— 2020 Fall
+
+|Date | Moderator | Topic / Paper |
+|-----|---|---|
+|07/01| Haoming Jiang | Generative Data Augmentation for Commonsense Reasoning [pdf](https://arxiv.org/abs/2004.11546 )|
+
 ## Schedule -- 2020 Summer
 
 |Date | Moderator | Topic / Paper |
